@@ -206,5 +206,12 @@ Repeated requests can be measured to observe the impact of caching.
 - Cache stampede and stale data must be considered in high-throughput applications.
 - Shared Redis caching helps maintain a common cache across application instances.
 
+## SonarCloud Integration
 
-MIT License.
+SonarCloud Project Link : https://sonarcloud.io/project/overview?id=prtkcse_cacheflow-springboot-redis
+
+SonarCloud Project Screenshot :
+
+<img width="845" height="493" alt="image" src="https://github.com/user-attachments/assets/ac4c8d26-29a3-4210-9273-4d231661837d" />
+
+
